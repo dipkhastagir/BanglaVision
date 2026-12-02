@@ -1,0 +1,24 @@
+﻿# Big data / generated folders
+bd_captions_bn_en/
+bd_checkpoints/
+bd_images/
+bd_translated_batches/
+bd_videos/
+coco_20k_checkpoints/
+coco_bengali/
+coco_dataset/
+results/
+
+# Model weights and big files
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+*.zip
+*.mp4
+
+# Python / Jupyter junk
+__pycache__/
+.ipynb_checkpoints/
+.env
